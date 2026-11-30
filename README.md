@@ -73,6 +73,8 @@ Os horários de atendimento são configurados no n8n, não neste repositório. O
 
 Na planilha do Muay Thai, mantenha as linhas ordenadas por dia e horário, acima da legenda. Os workflows `Confirmar Agendamento` não validam o horário: só criam o evento no Google Calendar e enviam as mensagens de WhatsApp.
 
+O assistente pessoal do Telegram (`[Assistente] Aviso de Novo Agendamento`, documentado em `../assistente/README.md`) lê esses eventos e depende do formato deles: título `Aula Experimental — <Modalidade> — <Nome>` e descrição com `WhatsApp: <número>` e `Agendado pelo site`. Se mudar esse formato em algum dos `Confirmar Agendamento`, ajuste também o nó "Monta Aviso", senão o aviso de agendamento para sem dar erro. O resumo diário e o `/agenda` do assistente usam a mesma janela de 14h às 22h do `[Personal] Slots Disponíveis`: mude os dois juntos.
+
 ## Deploy
 
 O deploy de produção é feito no EasyPanel (serviço `team-rediss-site`) com Nixpacks 1.41.0, a partir do branch `main` e com caminho de build `/`. Os comandos de instalação, build e início (`npm install`, `npm run build` e `npm run start`) estão definidos no `nixpacks.toml` e também nas configurações de construção do EasyPanel — mantenha os dois iguais.

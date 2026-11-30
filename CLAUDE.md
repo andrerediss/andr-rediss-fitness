@@ -57,6 +57,7 @@ Working hours are configured in n8n, not in this repo. Only free slots are offer
 - **Personal** (`[Personal] Slots Disponíveis`): `START_HOUR` / `END_HOUR` / `WORKING_DAYS` constants in the "Calcula Slots Livres" Code node. Currently 14:00 to 22:00 (last class at 21:00), Monday to Friday.
 - **Muay Thai** (`[Muay Thai] Slots Disponíveis`): the `Disponibilidade` tab of the `Muay_Thai_Particular_Disponibilidade` Google Sheet, with one row per weekday and hour (`dia_semana` without accents, `horario`, `disponivel` TRUE/FALSE). Currently 14:00 to 21:00, Monday to Friday. Keep rows ordered by day and hour, above the legend.
 - The `[Personal]` / `[Muay Thai] Confirmar Agendamento` workflows do not validate the hour; they only create the Calendar event and send the WhatsApp messages.
+- The personal Telegram assistant (`[Assistente] Aviso de Novo Agendamento`, documented in `../assistente/README.md`) reads these Calendar events and depends on their format: summary `Aula Experimental — <Modalidade> — <Nome>` and a description containing `WhatsApp: <número>` and `Agendado pelo site`. If you change that format in either `Confirmar Agendamento` workflow, update the "Monta Aviso" node too; otherwise the booking alert stops silently. The assistant's daily summary and `/agenda` also use the same 14:00–22:00 window as `[Personal] Slots Disponíveis`, so keep them in sync.
 
 **`calcYears` utility (index.tsx):** Computes years of martial arts practice from birth year + starting age, accounting for the April 6 birthday.
 
