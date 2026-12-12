@@ -8,7 +8,7 @@ export const Route = createFileRoute("/treinar/muaythai/")({
   component: MuayThaiPage,
   head: () => ({
     meta: [
-      { title: "Muay Thai em Guaíba — André Rediss" },
+      { title: "Muay Thai Particular em Guaíba — André Rediss" },
       { name: "description", content: "Aulas de Muay Thai individual ou em dupla em Guaíba - RS. Planos de 1x a 4x por semana. Mais de 27 anos de experiência." },
       { property: "og:url", content: "https://andrerediss.com/treinar/muaythai" },
     ],
