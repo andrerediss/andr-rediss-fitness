@@ -12,7 +12,9 @@ export const Route = createFileRoute("/treinar/turma/ct-ishigeki/")({
         content:
           "Nova turma de Muay Thai no CT Ishigeki, em Guaíba - RS. Aulas às terças e quintas, 20:30. R$149/mês. Turma em breve — entre na lista de espera.",
       },
+      { property: "og:url", content: "https://andrerediss.com/treinar/turma/ct-ishigeki" },
     ],
+    links: [{ rel: "canonical", href: "https://andrerediss.com/treinar/turma/ct-ishigeki" }],
   }),
 });
 

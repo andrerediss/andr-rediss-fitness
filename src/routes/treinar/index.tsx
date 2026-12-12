@@ -12,7 +12,9 @@ export const Route = createFileRoute("/treinar/")({
         content:
           "Personal Trainer, Muay Thai individual ou em turma. Veja valores, localização e agende seu treino com André Rediss em Guaíba - RS.",
       },
+      { property: "og:url", content: "https://andrerediss.com/treinar" },
     ],
+    links: [{ rel: "canonical", href: "https://andrerediss.com/treinar" }],
   }),
 });
 
