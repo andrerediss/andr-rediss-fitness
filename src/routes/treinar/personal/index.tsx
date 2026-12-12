@@ -8,9 +8,11 @@ export const Route = createFileRoute("/treinar/personal/")({
   component: PersonalPage,
   head: () => ({
     meta: [
-      { title: "Personal Trainer — André Rediss" },
+      { title: "Personal Trainer em Guaíba — André Rediss" },
       { name: "description", content: "Treino individualizado de musculação em Guaíba - RS. Planos de 1x a 4x por semana. CREF 040046-G/RS." },
+      { property: "og:url", content: "https://andrerediss.com/treinar/personal" },
     ],
+    links: [{ rel: "canonical", href: "https://andrerediss.com/treinar/personal" }],
   }),
 });
 

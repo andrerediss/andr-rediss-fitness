@@ -6,13 +6,15 @@ export const Route = createFileRoute("/treinar/turma/")({
   component: TurmaEscolhaPage,
   head: () => ({
     meta: [
-      { title: "Muay Thai Turma — André Rediss" },
+      { title: "Muay Thai Turma em Guaíba — André Rediss" },
       {
         name: "description",
         content:
           "Duas opções de turma de Muay Thai em Guaíba - RS: Studio Top Fitness e CT Ishigeki. Turmas em breve — entre na lista de espera.",
       },
+      { property: "og:url", content: "https://andrerediss.com/treinar/turma" },
     ],
+    links: [{ rel: "canonical", href: "https://andrerediss.com/treinar/turma" }],
   }),
 });
 

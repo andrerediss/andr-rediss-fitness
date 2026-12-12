@@ -12,7 +12,9 @@ export const Route = createFileRoute("/treinar/turma/studio-top-fitness/")({
         content:
           "Turma de Muay Thai com até 5 alunos em Guaíba - RS, no Studio Top Fitness. R$100/mês. Turma em breve — entre na lista de espera.",
       },
+      { property: "og:url", content: "https://andrerediss.com/treinar/turma/studio-top-fitness" },
     ],
+    links: [{ rel: "canonical", href: "https://andrerediss.com/treinar/turma/studio-top-fitness" }],
   }),
 });
 
